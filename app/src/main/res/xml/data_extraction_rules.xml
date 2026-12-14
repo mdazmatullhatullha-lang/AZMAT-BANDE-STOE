@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude session tokens, customer PII prefs, and salted admin PIN hash from cloud backup -->
+        <exclude domain="file" path="datastore/azmat_store_prefs.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/azmat_store_prefs.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>

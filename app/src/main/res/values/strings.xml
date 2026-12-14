@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Azmat Bandi Store</string>
+    <string name="brand_tagline">Neighborhood Essentials &amp; Pantry</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_more">More</string>
+    <string name="offline_banner_message">You are offline. Browsing cached data; live sync is paused.</string>
+    <string name="min_order_rule_banner">Minimum order value is ₹150</string>
+    <string name="error_min_order_not_met">Add ₹%.0f more to meet the ₹150 minimum order requirement.</string>
+    <string name="cd_brand_logo">Azmat Bandi Store logo</string>
+    <string name="cd_store_banner">Azmat Bandi Store storefront illustration</string>
+    <string name="cd_wishlist_toggle">Toggle wishlist</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_sync_catalog">Sync catalog from server</string>
+</resources>

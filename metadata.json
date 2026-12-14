@@ -1,0 +1,6 @@
+{
+  "name": "Azmat Bandi Store",
+  "description": "Native Android storefront for Azmat Bandi Store with catalog browsing, ₹150 minimum order cart, wishlist, rewards, customer demand requests, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
